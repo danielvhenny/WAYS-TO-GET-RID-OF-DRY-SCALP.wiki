@@ -37,7 +37,7 @@ Tea tree oil
 This oil is well known for its antiviral, antibacterial and antifungal properties. This makes tea tree oil a fantastic option to fight against dry hair and scalp. This oil has a great aroma and is an excellent moisturizer. Anyone who seriously wants to treat their dry scalp should consider using this oil.
 * Add a tablespoon of tea tree oil into your conditioner. This is a quick and economical way to fortify your conditioner.
 * Use products which have tea tree oil as an ingredient. Make use of shampoos and conditioners which contains this oil and is best suited for your hair type.
-*  
+ 
 **Honey treatment**
 Though honey is sticky, it can be used for making incredible conditioners. Given below are few natural conditioners which you can try.
 * Make a mixture by adding 4 tablespoons of extra virgin olive oil, 2 tablespoons of honey and 2 tablespoons of pure vegetable glycerin. Use this mixture as you would use your normal conditioner. 
@@ -48,7 +48,7 @@ Apple cider vinegar is very effective in fighting against dry scalp. The recipe 
 * Take 3 cups of water in a saucepan and add a handful of rosemary. Bring this mixture to a boil, then cover it and let it simmer for 45 minutes.
 * Strain this mixture and let it cool. To this add half a cup of apple cider vinegar and 10 drops of peppermint and rosemary oil each.
 * Spray this mixture generously after shampooing. You can rinse it out or let it stay in your hair. Apple cider vinegar helps to moisturize your dry scalp.
-*  
+  
 **Tips**
 * Harsh chemicals in shampoos and conditioners like sodium lauryl sulfate may dry your hair or cause irritation. So it is necessary to be aware of the products you use.
 * Over styling your hair with blow dryers, curlers and hot iron may cause structural and heat damage. It is better to use styling tools when necessary, so as to minimize the damage.
