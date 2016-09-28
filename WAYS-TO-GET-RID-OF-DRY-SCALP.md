@@ -1,8 +1,10 @@
 
 Are you worried about your dry hair and itchy dry scalp? You must have tried all the different conditioners purchased from the store but they didn’t help. A terrific way to eliminate dry hair and scalp is to incorporate natural products which are known to work wonders for the hair. 
-Sometimes dry scalp causes dandruff due to itching problems increases and hair thinning  starts. Hair thinning causes hair loss and it results in baldness. Hair transplantation is the only way to get rid of baldness. Countries like UK, Singapore and India are famous for hair transplantation. In India cities such as Delhi, Mumbai, Pune, Bangalore, Chennai and Ahmedabad are known for hair transplantation.  is famous for its low cost and better doctor experience.
+Sometimes dry scalp causes dandruff due to itching problems increases and hair thinning  starts. Hair thinning causes hair loss and it results in baldness. Hair transplantation is the only way to get rid of baldness. Countries like UK, Singapore and India are famous for hair transplantation. In India cities such as Delhi, Mumbai, Pune, Bangalore, Chennai and Ahemdabad are known for hair transplantation. [Hair transplant in Pune](http://www.clinicspots.com/hair-loss/India/Pune/hair-transplant/) is famous for its low cost and better doctor experience.
 
 Continue reading for few strategies, techniques and tips regarding how to acquire wonderful looking hair again.
+
+
 
 # Deep treatments
 **Deep treatment with eggs**
