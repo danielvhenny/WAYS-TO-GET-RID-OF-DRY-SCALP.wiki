@@ -19,7 +19,6 @@ Mayonnaise is prepared with eggs and oil, so it looks the same as the above trea
 •Leave it for 15 minutes
 •Thoroughly wash it with water before shampooing it.
  
-
 **Deep treatment with oil**
 People go for hot oil treatments at salons and spas and swear by their effectiveness. For deep treatment, try using virgin coconut oil even olive oil works out fine.
 •Warm the oil in the saucepan but be careful not to overheat it as you will be applying it to your scalp. 
@@ -27,7 +26,7 @@ People go for hot oil treatments at salons and spas and swear by their effective
 •Cover your hair with a shower cap and let it stand for around 30 minutes.
 •Use warm water to shampoo the hair.
  
-** Avocado for deep treatment**
+**** Avocado for deep treatment****
 Avocados which are rich in minerals, vitamins and natural oils are used for deep treatment. They make the hair glossy, soft and moisturized.
 •Blend 1 ripe avocado, 1 teaspoon of honey and 2 tablespoons of extra virgin olive oil.
 •Apply this mixture to the scalp and hair and cover with a shower cap for 30 minutes.
