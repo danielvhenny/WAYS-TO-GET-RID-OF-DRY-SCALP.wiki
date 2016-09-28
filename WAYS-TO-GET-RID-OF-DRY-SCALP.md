@@ -9,9 +9,9 @@ Continue reading for few strategies, techniques and tips regarding how to acquir
 # Deep treatments
 **Deep treatment with eggs**
 Deep treatments provide moisture, body and vibrancy to the dry hair in abundance. Eggs are rich in proteins and even the hair is made out of it, so it is obvious that eggs are a superb source for deep treatments.
-•Make a mixture by combining 2 egg yolks, 2 teaspoons of olive oil and 1/8 cup of water. Mix the solution till it is balanced. 
-•Put the mixture in your hair after shampooing, the hair should be damp not wet while doing so. Leave it for 15 minutes.
-•Use warm water to rinse it. (Hot water will cook the eggs)
+* •Make a mixture by combining 2 egg yolks, 2 teaspoons of olive oil and 1/8 cup of water. Mix the solution till it is balanced. 
+* •Put the mixture in your hair after shampooing, the hair should be damp not wet while doing so. Leave it for 15 minutes.
+* •Use warm water to rinse it. (Hot water will cook the eggs)
  
 **Mayonnaise for deep treatment**
 Mayonnaise is prepared with eggs and oil, so it looks the same as the above treatment. The only thing that sets it apart is that it contains vinegar. Vinegar disinfects the fungus or bacteria on your scalp which causes dryness and itching.
