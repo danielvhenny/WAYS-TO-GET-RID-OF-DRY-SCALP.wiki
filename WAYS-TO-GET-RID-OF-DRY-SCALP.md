@@ -38,7 +38,7 @@ This oil is well known for its antiviral, antibacterial and antifungal propertie
 •Add a tablespoon of tea tree oil into your conditioner. This is a quick and economical way to fortify your conditioner.
 •Use products which have tea tree oil as an ingredient. Make use of shampoos and conditioners which contains this oil and is best suited for your hair type.
  
-**Honey **
+**Honey treatment**
 Though honey is sticky, it can be used for making incredible conditioners. Given below are few natural conditioners which you can try.
 •Make a mixture by adding 4 tablespoons of extra virgin olive oil, 2 tablespoons of honey and 2 tablespoons of pure vegetable glycerin. Use this mixture as you would use your normal conditioner. 
 •Combine one part honey with two parts of conditioner and use it to condition your hair after shampooing. But be careful as honey can lighten your hair.
