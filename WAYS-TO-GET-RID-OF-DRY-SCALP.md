@@ -47,6 +47,7 @@ Though honey is sticky, it can be used for making incredible conditioners. Given
 * Make a mixture by adding 4 tablespoons of extra virgin olive oil, 2 tablespoons of honey and 2 tablespoons of pure vegetable glycerin. Use this mixture as you would use your normal conditioner. 
 * Combine one part honey with two parts of conditioner and use it to condition your hair after shampooing. But be careful as honey can lighten your hair.
 ![honeytreatment](http://www.lasonica.com.ar/images/Miel.jpg)
+
 **Apple cider vinegar**
 Apple cider vinegar is very effective in fighting against dry scalp. The recipe for the rinse given below is great for eliminating dandruff.
 * Take 3 cups of water in a saucepan and add a handful of rosemary. Bring this mixture to a boil, then cover it and let it simmer for 45 minutes.
