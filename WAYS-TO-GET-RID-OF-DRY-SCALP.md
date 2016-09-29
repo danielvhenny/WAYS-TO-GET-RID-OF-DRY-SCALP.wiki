@@ -52,8 +52,7 @@ Apple cider vinegar is very effective in fighting against dry scalp. The recipe 
 * Take 3 cups of water in a saucepan and add a handful of rosemary. Bring this mixture to a boil, then cover it and let it simmer for 45 minutes.
 * Strain this mixture and let it cool. To this add half a cup of apple cider vinegar and 10 drops of peppermint and rosemary oil each.
 * Spray this mixture generously after shampooing. You can rinse it out or let it stay in your hair. Apple cider vinegar helps to moisturize your dry scalp.
-![applecidervinegar](cdn2.stylecraze.com/wp-content/uploads/2013/11/4945-apple-cider-vinegar-for-skin-hair-and-health-270x130.jpg)
-  
+![applecidervinegar](http://vkool.com/wp-content/uploads/2015/12/apple-cider-vinegar2.jpg)
 **Tips**
 * Harsh chemicals in shampoos and conditioners like sodium lauryl sulfate may dry your hair or cause irritation. So it is necessary to be aware of the products you use.
 * Over styling your hair with blow dryers, curlers and hot iron may cause structural and heat damage. It is better to use styling tools when necessary, so as to minimize the damage.
