@@ -32,7 +32,9 @@ Avocados which are rich in minerals, vitamins and natural oils are used for deep
 * Blend 1 ripe avocado, 1 teaspoon of honey and 2 tablespoons of extra virgin olive oil.
 * Apply this mixture to the scalp and hair and cover with a shower cap for 30 minutes.
 * Thoroughly wash the hair with warm water. As avocado is fibrous it takes longer to wash it off the hair. Gently shampoo afterwards.
+
  ![Avocado treatment](http://www.fashionlady.in/wp-content/uploads/2015/08/best-curly-hair-masks.jpg)
+
 **Natural conditioners**
 Tea tree oil
 This oil is well known for its antiviral, antibacterial and antifungal properties. This makes tea tree oil a fantastic option to fight against dry hair and scalp. This oil has a great aroma and is an excellent moisturizer. Anyone who seriously wants to treat their dry scalp should consider using this oil.
