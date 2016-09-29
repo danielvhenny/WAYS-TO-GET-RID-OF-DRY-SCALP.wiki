@@ -12,13 +12,13 @@ Deep treatments provide moisture, body and vibrancy to the dry hair in abundance
 * Make a mixture by combining 2 egg yolks, 2 teaspoons of olive oil and 1/8 cup of water. Mix the solution till it is balanced. 
 * Put the mixture in your hair after shampooing, the hair should be damp not wet while doing so. Leave it for 15 minutes.
 * Use warm water to rinse it. (Hot water will cook the eggs)
- 
+ ![treatmentwitheggs](http://onycworld.com/wp-content/uploads/2016/02/Egg-Hair-Mask-ONYC-Hair-Care-Guide-Hair-Spa-Treatments-That-We-Can-Do-At-Home.jpg)
 **Mayonnaise for deep treatment**
 Mayonnaise is prepared with eggs and oil, so it looks the same as the above treatment. The only thing that sets it apart is that it contains vinegar. Vinegar disinfects the fungus or bacteria on your scalp which causes dryness and itching.
 * Apply mayonnaise, about half a cup to your dry hair. Massage it well into the roots and scalp and cover it with a shower cap.
 * Leave it for 15 minutes
 * Thoroughly wash it with water before shampooing it.
- 
+ ![mayonnaise](http://3.bp.blogspot.com/-Wuznla26tzQ/VoK2mhDBzAI/AAAAAAAAAyY/pHkXaU3L958/s1600/Mayo-650x365.png)
 **Deep treatment with oil**
 People go for hot oil treatments at salons and spas and swear by their effectiveness. For deep treatment, try using virgin coconut oil even olive oil works out fine.
 * Warm the oil in the saucepan but be careful not to overheat it as you will be applying it to your scalp. 
