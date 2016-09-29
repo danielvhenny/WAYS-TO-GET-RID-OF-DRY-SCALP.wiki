@@ -25,7 +25,7 @@ People go for hot oil treatments at salons and spas and swear by their effective
 * Put oil in your hair by making sections.
 * Cover your hair with a shower cap and let it stand for around 30 minutes.
 * Use warm water to shampoo the hair.
-![deep oil treatments](http://www.acneresourcecenter.com/acne/acne-facts-tips-and-treatments)
+![deepoiltreatment](http://www.acneresourcecenter.com/images/coconut-oil.jpg)
  
 **Avocado for deep treatment**
 Avocados which are rich in minerals, vitamins and natural oils are used for deep treatment. They make the hair glossy, soft and moisturized.
