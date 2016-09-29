@@ -13,6 +13,7 @@ Deep treatments provide moisture, body and vibrancy to the dry hair in abundance
 * Put the mixture in your hair after shampooing, the hair should be damp not wet while doing so. Leave it for 15 minutes.
 * Use warm water to rinse it. (Hot water will cook the eggs)
  ![treatmentwitheggs](http://onycworld.com/wp-content/uploads/2016/02/Egg-Hair-Mask-ONYC-Hair-Care-Guide-Hair-Spa-Treatments-That-We-Can-Do-At-Home.jpg)
+
 **Mayonnaise for deep treatment**
 Mayonnaise is prepared with eggs and oil, so it looks the same as the above treatment. The only thing that sets it apart is that it contains vinegar. Vinegar disinfects the fungus or bacteria on your scalp which causes dryness and itching.
 * Apply mayonnaise, about half a cup to your dry hair. Massage it well into the roots and scalp and cover it with a shower cap.
@@ -54,6 +55,7 @@ Apple cider vinegar is very effective in fighting against dry scalp. The recipe 
 * Strain this mixture and let it cool. To this add half a cup of apple cider vinegar and 10 drops of peppermint and rosemary oil each.
 * Spray this mixture generously after shampooing. You can rinse it out or let it stay in your hair. Apple cider vinegar helps to moisturize your dry scalp.
 ![applecidervinegar](http://vkool.com/wp-content/uploads/2015/12/apple-cider-vinegar2.jpg)
+
 **Tips**
 * Harsh chemicals in shampoos and conditioners like sodium lauryl sulfate may dry your hair or cause irritation. So it is necessary to be aware of the products you use.
 * Over styling your hair with blow dryers, curlers and hot iron may cause structural and heat damage. It is better to use styling tools when necessary, so as to minimize the damage.
