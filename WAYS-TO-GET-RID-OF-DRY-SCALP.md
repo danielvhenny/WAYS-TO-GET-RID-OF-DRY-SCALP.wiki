@@ -40,8 +40,7 @@ Tea tree oil
 This oil is well known for its antiviral, antibacterial and antifungal properties. This makes tea tree oil a fantastic option to fight against dry hair and scalp. This oil has a great aroma and is an excellent moisturizer. Anyone who seriously wants to treat their dry scalp should consider using this oil.
 * Add a tablespoon of tea tree oil into your conditioner. This is a quick and economical way to fortify your conditioner.
 * Use products which have tea tree oil as an ingredient. Make use of shampoos and conditioners which contains this oil and is best suited for your hair type.
-![teadtreeoil](vkool.com/wp-content/uploads/2015/04/how-to-get-rid-of-boils-tea-tree-oil.jpg)
- 
+![teatreeoil](http://healthybenefits.info/wp-content/uploads/2014/01/Tea-Tree-Oil.jpg)
 **Honey treatment**
 Though honey is sticky, it can be used for making incredible conditioners. Given below are few natural conditioners which you can try.
 * Make a mixture by adding 4 tablespoons of extra virgin olive oil, 2 tablespoons of honey and 2 tablespoons of pure vegetable glycerin. Use this mixture as you would use your normal conditioner. 
