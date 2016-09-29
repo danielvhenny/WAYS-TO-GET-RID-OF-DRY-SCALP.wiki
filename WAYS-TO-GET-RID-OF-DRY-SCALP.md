@@ -20,6 +20,7 @@ Mayonnaise is prepared with eggs and oil, so it looks the same as the above trea
 * Leave it for 15 minutes
 * Thoroughly wash it with water before shampooing it.
  ![mayonnaise](http://3.bp.blogspot.com/-Wuznla26tzQ/VoK2mhDBzAI/AAAAAAAAAyY/pHkXaU3L958/s1600/Mayo-650x365.png)
+
 **Deep treatment with oil**
 People go for hot oil treatments at salons and spas and swear by their effectiveness. For deep treatment, try using virgin coconut oil even olive oil works out fine.
 * Warm the oil in the saucepan but be careful not to overheat it as you will be applying it to your scalp. 
